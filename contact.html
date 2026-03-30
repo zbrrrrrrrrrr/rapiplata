@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | RapiPlata — Obt&eacute;n Financiamiento Empresarial | St. Petersburg, FL</title>
+  <meta name="description" content="Contacta a RapiPlata para financiamiento empresarial r&aacute;pido. Llama al (813) 400-6567 o escr&iacute;benos a info@rapiplata.com. Capital de trabajo, pr&eacute;stamos, l&iacute;neas de cr&eacute;dito y m&aacute;s.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">Rapi<span>Plata</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="services.html">Productos</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="contact.html" class="active">Contacto</a></li>
+        <li><a href="contact.html" class="nav-cta">Obt&eacute;n Fondeo</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir men&uacute;">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="fade-up">
+        <h1>Vamos a fondearte.</h1>
+        <p class="text-large">Cu&eacute;ntanos sobre tu negocio y lo que necesitas. Un asesor de fondeo te contactar&aacute; en horas — no en d&iacute;as.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-gray">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="fade-up">
+          <div class="contact-info-card">
+            <div class="contact-info-item">
+              <div class="contact-info-icon">&#128222;</div>
+              <div>
+                <h4>Tel&eacute;fono</h4>
+                <a href="tel:8134006567">(813) 400-6567</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">&#9993;</div>
+              <div>
+                <h4>Correo</h4>
+                <a href="mailto:info@rapiplata.com">info@rapiplata.com</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">&#128205;</div>
+              <div>
+                <h4>Ubicaci&oacute;n</h4>
+                <p>St. Petersburg, Florida</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">&#128336;</div>
+              <div>
+                <h4>Horario</h4>
+                <p>Lunes – Viernes<br>9:00 AM – 6:00 PM EST</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="fade-up">
+          <form class="contact-form" id="contactForm" action="#" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">Nombre</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Juan" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Apellido</label>
+                <input type="text" id="lastName" name="lastName" placeholder="P&eacute;rez" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Correo Electr&oacute;nico</label>
+                <input type="email" id="email" name="email" placeholder="juan@empresa.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Tel&eacute;fono</label>
+                <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="company">Nombre del Negocio</label>
+              <input type="text" id="company" name="company" placeholder="Tu Empresa">
+            </div>
+            <div class="form-group">
+              <label for="service">&iquest;Qu&eacute; tipo de fondeo buscas?</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Selecciona un producto</option>
+                <option value="capital-de-trabajo">Capital de Trabajo</option>
+                <option value="prestamo-a-plazo">Pr&eacute;stamo a Plazo</option>
+                <option value="prestamo-sba">Pr&eacute;stamo SBA</option>
+                <option value="linea-de-credito">L&iacute;nea de Cr&eacute;dito</option>
+                <option value="financiamiento-equipo">Financiamiento de Equipo</option>
+                <option value="basado-en-ingresos">Financiamiento Basado en Ingresos</option>
+                <option value="factoraje">Factoraje de Facturas</option>
+                <option value="multiples">M&uacute;ltiples Productos</option>
+                <option value="no-seguro">No estoy seguro — necesito orientaci&oacute;n</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Cu&eacute;ntanos sobre tu negocio y necesidades de fondeo</label>
+              <textarea id="message" name="message" placeholder="&iquest;Cu&aacute;nto necesitas, para qu&eacute; lo usar&aacute;s, y cualquier otro detalle que nos ayude a encontrar la soluci&oacute;n correcta?" rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 18px;">Ver Mis Opciones de Fondeo</button>
+            <p class="form-note">Un asesor te contactar&aacute; en horas. Para necesidades urgentes, ll&aacute;manos al <a href="tel:8134006567">(813) 400-6567</a>.</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Rapi<span>Plata</span></a>
+          <p>Soluciones de financiamiento empresarial — aprobaciones r&aacute;pidas, tasas competitivas y soporte dedicado. St. Petersburg, Florida.</p>
+        </div>
+        <div>
+          <h4>P&aacute;ginas</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="services.html">Productos</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Productos</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#capital-de-trabajo">Capital de Trabajo</a></li>
+            <li><a href="services.html#prestamos-a-plazo">Pr&eacute;stamos a Plazo</a></li>
+            <li><a href="services.html#prestamos-sba">Pr&eacute;stamos SBA</a></li>
+            <li><a href="services.html#lineas-de-credito">L&iacute;neas de Cr&eacute;dito</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul class="footer-links">
+            <li><a href="tel:8134006567">(813) 400-6567</a></li>
+            <li><a href="mailto:info@rapiplata.com">info@rapiplata.com</a></li>
+            <li>St. Petersburg, Florida</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 RapiPlata. Todos los derechos reservados.</p>
+        <p>rapiplata.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
